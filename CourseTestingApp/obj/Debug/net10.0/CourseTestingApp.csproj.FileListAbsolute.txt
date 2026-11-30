@@ -1,0 +1,14 @@
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp.deps.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp.runtimeconfig.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.AssemblyInfoInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.AssemblyInfo.cs
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.csproj.CoreCompileInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/refint/CourseTestingApp.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.genruntimeconfig.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/ref/CourseTestingApp.dll

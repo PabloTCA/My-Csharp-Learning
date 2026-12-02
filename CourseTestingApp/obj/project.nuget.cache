@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "J+XdpAQ7hkI=",
+  "dgSpecHash": "l9kSaFKKGXc=",
   "success": true,
   "projectFilePath": "/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/CourseTestingApp.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/hato/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/hato/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/hato/.nuget/packages/microsoft.netcore.app.host.osx-arm64/10.0.15/microsoft.netcore.app.host.osx-arm64.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }

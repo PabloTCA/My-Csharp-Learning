@@ -12,3 +12,6 @@
 /Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.pdb
 /Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.genruntimeconfig.cache
 /Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/ref/CourseTestingApp.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/bin/Debug/net10.0/CourseTestingApp.runtimeconfig.dev.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTestingApp.sourcelink.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/CourseTestingApp/obj/Debug/net10.0/CourseTe.CE3FEDF5.Up2Date

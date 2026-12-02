@@ -1,0 +1,17 @@
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator.deps.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator.runtimeconfig.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator.runtimeconfig.dev.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/bin/Debug/net10.0/Calculator.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfoInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfo.cs
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.csproj.CoreCompileInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.sourcelink.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/refint/Calculator.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.genruntimeconfig.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/ref/Calculator.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/Calculator/obj/Debug/net10.0/Calculator.csproj.Up2Date

@@ -3,6 +3,52 @@
 
 // Console.WriteLine("-------------------Testing Grounds------------------------");
 
+static List<string> OnlyUpperCaseWords(List<string> words)
+{
+    List<string> upperCaseWords = new List<string>();
+    foreach (var word in words)
+    {
+        if ((!word.Any(char.IsDigit) || !word.Any(char.IsSymbol)) && word == word.ToUpper())
+        {
+            if(!upperCaseWords.Contains(word))
+            {
+                upperCaseWords.Add(word);
+            }
+        }
+    }
+
+    return upperCaseWords;
+}
+// Other way to solve this example is:
+bool IsUpperCase(string word)
+{
+    var isUpperCase = true;
+    foreach (var letter in word)
+    {
+        if (!char.IsUpper(letter)) isUpperCase = false;
+    }
+    return isUpperCase;
+}
+
+List<string> VarOnlyUpperCaseWords(List<string> words)
+{
+    var result = new List<string>();
+    foreach (var word in words)
+    {
+        if (result.Contains(word))
+        {
+            continue;
+        }
+        bool isWordUpperCase = IsUpperCase(word);
+        if (isWordUpperCase)
+        {
+            result.Add(word);
+        }
+    }
+    return result;
+}
+
+
 void arrayMethod()
 {
     char[,] letter = new char[2, 3];
@@ -28,6 +74,27 @@ void arrayMethod()
 }
 
 arrayMethod();
+return;
+
+static void ListTesting()
+{
+    List<string> words = new List<string>()
+    {
+        "First Word",
+        "Second Word",
+        "Third Word"
+    };
+    Console.WriteLine("Count of element is: " + words.Count);
+    // words.Add("First Word");
+    Console.WriteLine("Count of element is: " + words.Count);
+    // words.Add("Second Word");
+    Console.WriteLine("Count of element is: " + words.Count);
+    // words.Add("Third Word");
+    foreach (var word in words)
+    {
+        Console.WriteLine(word);
+    }
+}
 
 void getAllProcess()
 {
@@ -79,7 +146,5 @@ static string RepeatCharacter(char character, int targetLenght)
     return stringToReturn;
 }
 
-// Console.WriteLine(ConvertPointsToGrade(4));
-Console.WriteLine(RepeatCharacter('c', 4));
 
 // Console.WriteLine();

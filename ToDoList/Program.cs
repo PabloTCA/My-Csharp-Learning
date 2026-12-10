@@ -1,4 +1,7 @@
-﻿var toDoList = new List<string>();
+﻿
+
+//Declaring the to do list (a list of strings)
+var toDoList = new List<string>();
 Console.WriteLine("Hello");
 
 bool stillRunning = true;
@@ -27,12 +30,19 @@ while (stillRunning)
             }
             break;
         case "A":
+            if(toDoList.Count > 0) PrintSelectedOption("See all todos");
+            else Console.WriteLine("NO TODOs have been added yet.");
             PrintSelectedOption("Add a to do");
             var newItem = Console.ReadLine();
-            if (newItem != "")
+            if (newItem == "")
             {
-                toDoList.Add(newItem);
+                
             }
+            else if (toDoList.Contains(newItem))
+            {
+                Console.WriteLine();
+            }
+            toDoList.Add(newItem);
             break;
         case "R":
             PrintSelectedOption("Remove a task");
@@ -44,6 +54,9 @@ while (stillRunning)
         case "E":
             PrintSelectedOption("Exit");
             stillRunning = false;
+            break;
+        default:
+            Console.WriteLine("Invalid input, please select a valid option\n");
             break;
     }
 }

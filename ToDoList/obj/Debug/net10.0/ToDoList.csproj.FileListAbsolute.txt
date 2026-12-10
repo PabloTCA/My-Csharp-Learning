@@ -1,0 +1,17 @@
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList.deps.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList.runtimeconfig.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList.runtimeconfig.dev.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/bin/Debug/net10.0/ToDoList.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.AssemblyInfoInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.AssemblyInfo.cs
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.csproj.CoreCompileInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.sourcelink.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/refint/ToDoList.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.genruntimeconfig.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ref/ToDoList.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/ToDoList/obj/Debug/net10.0/ToDoList.csproj.Up2Date

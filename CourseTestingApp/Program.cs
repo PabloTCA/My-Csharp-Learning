@@ -3,6 +3,38 @@
 
 // Console.WriteLine("-------------------Testing Grounds------------------------");
 
+//TryParse METHOD
+Console.WriteLine("Enter a Number: ");
+var userInput = Console.ReadLine();
+
+bool isParsingSuccessful = int.TryParse(userInput, out int number);
+
+Console.WriteLine(isParsingSuccessful);
+Console.WriteLine(number);
+
+
+
+var numbers = new[] { 10, -8, 3, -2, 9 };
+int nonPositiveCount;
+var onlyPositive = GetOnlyPositive(numbers, out nonPositiveCount);
+Console.WriteLine(nonPositiveCount);
+
+List<int> GetOnlyPositive(int[] numbers, out int countOfNonPositive)
+{
+    countOfNonPositive = 0;
+    var result = new List<int>();
+    foreach (int number in numbers)
+    {
+        if (number > 0) result.Add(number);
+        else countOfNonPositive++;
+    }
+    
+    return result;
+}
+
+
+
+
 static List<string> OnlyUpperCaseWords(List<string> words)
 {
     List<string> upperCaseWords = new List<string>();

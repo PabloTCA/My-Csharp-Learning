@@ -1,7 +1,7 @@
 ﻿
 
 //Declaring the to do list (a list of strings)
-var toDoList = new List<string>();
+var toDoList = new List<string?>();
 Console.WriteLine("Hello");
 
 bool stillRunning = true;
@@ -33,16 +33,8 @@ while (stillRunning)
             if(toDoList.Count > 0) PrintSelectedOption("See all todos");
             else Console.WriteLine("NO TODOs have been added yet.");
             PrintSelectedOption("Add a to do");
-            var newItem = Console.ReadLine();
-            if (newItem == "")
-            {
-                
-            }
-            else if (toDoList.Contains(newItem))
-            {
-                Console.WriteLine();
-            }
-            toDoList.Add(newItem);
+            AddTodo();
+            Console.WriteLine("TODO Successfully added");
             break;
         case "R":
             PrintSelectedOption("Remove a task");
@@ -59,6 +51,33 @@ while (stillRunning)
             Console.WriteLine("Invalid input, please select a valid option\n");
             break;
     }
+}
+
+void AddTodo()
+{
+    var userInput = StringVerification();
+    var validTodo = !toDoList.Contains(userInput);
+    while (!validTodo)
+    {
+        Console.WriteLine("The description must be unique.");
+        userInput = StringVerification();
+        validTodo = !toDoList.Contains(userInput);
+    }
+    toDoList.Add(userInput);
+}
+string? StringVerification()
+{
+    Console.WriteLine("Please add a TODO");
+    var userInput = Console.ReadLine();
+    var validString = userInput?.Trim() != string.Empty;
+    while (!validString) 
+    {
+        Console.WriteLine("The description cannot be empty");
+        Console.WriteLine("Please Enter the TODO description:");
+        userInput = Console.ReadLine();
+        validString = userInput?.Trim() != string.Empty;
+    }
+    return userInput;
 }
 void PrintSelectedOption(string optionSelected)
 {

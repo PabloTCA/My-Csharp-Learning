@@ -1,12 +1,8 @@
-﻿
-
-//Declaring the to do list (a list of strings)
+﻿//Declaring the to do list (a list of strings)
 var toDoList = new List<string?>();
+var stillRunning = true;
+
 Console.WriteLine("Hello");
-
-bool stillRunning = true;
-
-
 while (stillRunning)
 {
     // APP Menu
@@ -18,16 +14,11 @@ while (stillRunning)
     
     // Handle a user Input
     var choice = Console.ReadLine();
-    // Console.WriteLine(choice);
 
-    switch (choice.ToUpper())
+    switch (choice?.ToUpperInvariant())
     {
         case "S":
-            PrintSelectedOption("See all todos");
-            foreach (var toDo in toDoList)
-            {
-                Console.WriteLine($"{toDoList.IndexOf(toDo) + 1} - {toDo}");
-            }
+            PrintToDoList();
             break;
         case "A":
             PrintToDoList();
@@ -38,28 +29,7 @@ while (stillRunning)
         case "R":
             PrintSelectedOption("Remove a task");
             PrintToDoList();
-            if (toDoList.Count > 0)
-            {
-                Console.WriteLine("Enter the number of the task you want to remove");
-                var userInput = Console.ReadLine();
-                bool successfulParse = int.TryParse(userInput, out var number);
-                while (!successfulParse && userInput?.Trim().Length > 0)
-                {
-                    if(!(userInput?.Trim().Length > 0))
-                    {
-                        Console.WriteLine("Selected index cannot be empty.");
-                        Console.WriteLine("Enter the number of the task you want to remove");
-                    }
-
-                    if (!successfulParse)
-                    {
-                        Console.WriteLine("Invalid option, please enter a valid number.");
-                        userInput = Console.ReadLine();
-                        successfulParse = int.TryParse(userInput, out number);
-                    }
-                }
-                toDoList.RemoveAt(number - 1);
-            }
+            RemoveATodo();
             break;
         case "E":
             PrintSelectedOption("Exit");
@@ -74,8 +44,52 @@ while (stillRunning)
 return;
 
 void PrintToDoList(){
-    if(toDoList.Count > 0) PrintSelectedOption("See all todos");
+    if(toDoList.Count > 0)
+    {
+        PrintSelectedOption("See all todos");
+        foreach (var todo in toDoList)
+        {
+            Console.WriteLine($"{toDoList.IndexOf(todo) + 1} - {todo}");
+        }
+    }
     else Console.WriteLine("NO TODOs have benn added yet");
+}
+
+void RemoveATodo()
+{
+    if (toDoList.Count <= 0) return;
+    var userInputLoop = true;
+    while (userInputLoop)
+    {
+        Console.WriteLine("Enter the number of the task you want to remove");
+        var userInput = Console.ReadLine();
+        if (userInput?.Trim().Length == 0)
+        {
+            Console.WriteLine("Selected index cannot be empty.");
+            Console.WriteLine("Enter the number of the task you want to remove");
+        }
+        else
+        {
+            var successfulParse = int.TryParse(userInput, out var number);
+            if (!successfulParse)
+            {
+                Console.WriteLine("Invalid option, please enter a valid number.");
+            }
+            else
+            {
+                if(toDoList.Contains(userInput))
+                {
+                    toDoList.RemoveAt(number - 1);
+                    userInputLoop = false;
+                }
+                else
+                {
+                    Console.WriteLine("The given index is not valid");
+                    PrintToDoList();
+                }
+            }
+        }
+    }
 }
 
 void AddTodo()

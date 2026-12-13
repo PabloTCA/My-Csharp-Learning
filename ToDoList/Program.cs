@@ -30,18 +30,36 @@ while (stillRunning)
             }
             break;
         case "A":
-            if(toDoList.Count > 0) PrintSelectedOption("See all todos");
-            else Console.WriteLine("NO TODOs have been added yet.");
+            PrintToDoList();
             PrintSelectedOption("Add a to do");
             AddTodo();
             Console.WriteLine("TODO Successfully added");
             break;
         case "R":
             PrintSelectedOption("Remove a task");
-            Console.WriteLine("Enter the number of the task you want to remove");
-            var userInput = Console.ReadLine();
-            var value = int.Parse(userInput) - 1;
-            toDoList.RemoveAt(value);
+            PrintToDoList();
+            if (toDoList.Count > 0)
+            {
+                Console.WriteLine("Enter the number of the task you want to remove");
+                var userInput = Console.ReadLine();
+                bool successfulParse = int.TryParse(userInput, out var number);
+                while (!successfulParse && userInput?.Trim().Length > 0)
+                {
+                    if(!(userInput?.Trim().Length > 0))
+                    {
+                        Console.WriteLine("Selected index cannot be empty.");
+                        Console.WriteLine("Enter the number of the task you want to remove");
+                    }
+
+                    if (!successfulParse)
+                    {
+                        Console.WriteLine("Invalid option, please enter a valid number.");
+                        userInput = Console.ReadLine();
+                        successfulParse = int.TryParse(userInput, out number);
+                    }
+                }
+                toDoList.RemoveAt(number - 1);
+            }
             break;
         case "E":
             PrintSelectedOption("Exit");
@@ -51,6 +69,13 @@ while (stillRunning)
             Console.WriteLine("Invalid input, please select a valid option\n");
             break;
     }
+}
+
+return;
+
+void PrintToDoList(){
+    if(toDoList.Count > 0) PrintSelectedOption("See all todos");
+    else Console.WriteLine("NO TODOs have benn added yet");
 }
 
 void AddTodo()

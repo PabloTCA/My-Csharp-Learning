@@ -20,11 +20,15 @@
 
 var rectangle1 = new Rectangle(2,3);
 var calculator = new ShapesMeasurementCalculator();
-Console.WriteLine(rectangle1.Height);
+Console.WriteLine(rectangle1.GetHeight());
+Console.WriteLine(rectangle1.Width);
 Console.WriteLine(rectangle1.CalculateArea());
 Console.WriteLine(rectangle1.CalculateCircumference());
 Console.WriteLine(calculator.CalculateRectangleArea(rectangle1));
 Console.WriteLine(calculator.CalculateRectangleCircumference(rectangle1));
+
+// Using the width property
+// rectangle1.Width = 30; only when the set is public
 
 var hotel = new HotelBooking("Hato", DateTime.Today, 4);
 Console.WriteLine(hotel.EndDate);
@@ -135,17 +139,54 @@ class HotelBooking
 
 class Rectangle
 {
-    public int Width;
-    public int Height;
+    private const int NumberOfSides = 4;
+    // By setting the fields as readonly this makes them impossible to modify them after they are assign in the constructor
+    // public readonly int Width;
+    // public readonly int Height;
+    
+    // If we want to create a private for writing but public for reading:
+    private int _width;
+    private int _height;
+    
+    //Special method for reading those private fields:
+    public int GetHeight() => _height;
+    public void SetHeight(int value)
+    {
+        if (value > 0)
+        {
+            _height = value;
+        }
+    }
+    //Same methods but they are included in C#
+    // Also this is the old way to call them:
+    // public int Width
+    // {
+    //     get
+    //     {
+    //         return _width;
+    //     }
+    //     private set
+    //     {
+    //         if (value < 10)
+    //         {
+    //             _width = value;
+    //         }
+    //     }
+    // }
+    // but let's use the newer way
+    public int Width { get; private set; }
+
+
     public Rectangle(int width, int height)
     {
-        Width = GetLengthOrDefault(width, nameof(Width));
-        Height = GetLengthOrDefault(height, nameof(Height));
+        // There is no problem to assign a value here because this is the constructor
+        _width = GetLengthOrDefault(width, nameof(_width));
+        _height = GetLengthOrDefault(height, nameof(_height));
     }
 
     private int GetLengthOrDefault(int length, string name)
     {
-        int defaultValueIfNonPositive = 1;
+        const int defaultValueIfNonPositive = 1;
         if (length <= 0)
         {
             Console.WriteLine($"{name} must be positive number");
@@ -156,22 +197,47 @@ class Rectangle
 
     public int CalculateCircumference()
     {
-        return 2 * Width + 2 * Height;
+        return 2 * _width + 2 * _height;
     }
     // Expression body method:
-    public int CalculateArea() => Width * Height;
+    public int CalculateArea() => _width * _height;
 }
 
 class ShapesMeasurementCalculator
 {
     public int CalculateRectangleCircumference(Rectangle rectangle)
     {
-        return 2 * rectangle.Width + 2 * rectangle.Height;
+        return 2 * rectangle.Width + 2 * rectangle.GetHeight();
     }
 
     public int CalculateRectangleArea(Rectangle rectangle)
     {
-        return rectangle.Width * rectangle.Height;
+        return rectangle.Width * rectangle.GetHeight();
+    }
+}
+
+public class Order
+{
+    // private string _item;
+    private DateTime _date;
+
+    public string Item { get; }
+    public DateTime Date
+    {
+        get;
+        set
+        {
+            field = value;
+            if(value.Year == DateTime.Now.Year)
+            {
+                _date = value;
+            }
+        }
+    }
+    public Order(string item, DateTime date)
+    {
+        Item = item;
+        Date = date;
     }
 }
 

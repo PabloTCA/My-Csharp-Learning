@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/NamesSRP/">
+    <Project Path="NamesSRP/NamesSRP.csproj" />
+  </Folder>
   <Project Path="Calculator/Calculator.csproj" />
   <Project Path="CourseTestingApp/CourseTestingApp.csproj" />
   <Project Path="ToDoList/ToDoList.csproj" />

@@ -1,0 +1,17 @@
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP.deps.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP.runtimeconfig.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP.runtimeconfig.dev.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/bin/Debug/net11.0/NamesSRP.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.AssemblyInfoInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.AssemblyInfo.cs
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.csproj.CoreCompileInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.sourcelink.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/refint/NamesSRP.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.genruntimeconfig.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/ref/NamesSRP.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/NamesSRP/obj/Debug/net11.0/NamesSRP.csproj.Up2Date

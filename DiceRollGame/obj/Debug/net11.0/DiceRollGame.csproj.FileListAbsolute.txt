@@ -1,0 +1,17 @@
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame.deps.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame.runtimeconfig.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame.runtimeconfig.dev.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/bin/Debug/net11.0/DiceRollGame.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.AssemblyInfoInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.AssemblyInfo.cs
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.csproj.CoreCompileInputs.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.sourcelink.json
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/refint/DiceRollGame.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.pdb
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRollGame.genruntimeconfig.cache
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/ref/DiceRollGame.dll
+/Users/hato/Documents/Development/Csharp/csharp-masterclass/CourseTestingApp/DiceRollGame/obj/Debug/net11.0/DiceRoll.069C6C0F.Up2Date

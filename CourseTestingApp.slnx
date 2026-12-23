@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/DiceRollGame/">
+    <Project Path="DiceRollGame/DiceRollGame.csproj" />
+  </Folder>
   <Folder Name="/NamesSRP/">
     <Project Path="NamesSRP/NamesSRP.csproj" />
   </Folder>

@@ -3,6 +3,18 @@
 
 // Console.WriteLine("-------------------Testing Grounds------------------------");
 
+
+using CourseTestingApp.ObjectOrientedProgramming;
+
+var pizza = new Inheritance.Pizza();
+
+pizza.AddIngredient(new Inheritance.Cheddar());
+pizza.AddIngredient(new Inheritance.Mozzarella());
+pizza.AddIngredient(new Inheritance.TomatoSauce());
+
+Console.WriteLine(pizza.Describe());
+Console.ReadKey();
+
 //TryParse METHOD
 //
 // void getAllProcess()
@@ -16,26 +28,26 @@
 //     }
 // }
 // getAllProcess();
-
-
-var rectangle1 = new Rectangle(2,3);
-var calculator = new ShapesMeasurementCalculator();
-Console.WriteLine(rectangle1.GetHeight());
-Console.WriteLine(rectangle1.Width);
-Console.WriteLine(rectangle1.CalculateArea());
-Console.WriteLine(rectangle1.CalculateCircumference());
-Console.WriteLine(calculator.CalculateRectangleArea(rectangle1));
-Console.WriteLine(calculator.CalculateRectangleCircumference(rectangle1));
-
-// Using the width property
-// rectangle1.Width = 30; only when the set is public
-
-var hotel = new HotelBooking("Hato", DateTime.Today, 4);
-Console.WriteLine(hotel.EndDate);
-Console.ReadKey();
-
-var medicalAppointment = new MedicalAppointment("John Smith", new DateTime(2023,4,4));
-medicalAppointment.Reschedule(new DateTime(2023,4,5));
+//
+//
+// var rectangle1 = new Rectangle(2,3);
+// var calculator = new ShapesMeasurementCalculator();
+// Console.WriteLine(rectangle1.GetHeight());
+// Console.WriteLine(rectangle1.Width);
+// Console.WriteLine(rectangle1.CalculateArea());
+// Console.WriteLine(rectangle1.CalculateCircumference());
+// Console.WriteLine(calculator.CalculateRectangleArea(rectangle1));
+// Console.WriteLine(calculator.CalculateRectangleCircumference(rectangle1));
+//
+// // Using the width property
+// // rectangle1.Width = 30; only when the set is public
+//
+// var hotel = new HotelBooking("Hato", DateTime.Today, 4);
+// Console.WriteLine(hotel.EndDate);
+// Console.ReadKey();
+//
+// var medicalAppointment = new MedicalAppointment("John Smith", new DateTime(2023,4,4));
+// medicalAppointment.Reschedule(new DateTime(2023,4,5));
 public class Dog
 {
     private string _name;

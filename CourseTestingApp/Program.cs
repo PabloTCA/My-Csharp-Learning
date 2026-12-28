@@ -3,16 +3,37 @@
 
 // Console.WriteLine("-------------------Testing Grounds------------------------");
 
+var numbers = new List<int> { 1, 4, 6, -1, 12, 44, -8, -19 };
+bool shallAddPositiveOnly = true;
+NumbersSumCalculator calculator =
+    shallAddPositiveOnly ? new PositiveNumbersSumCalculator() : new NumbersSumCalculator();
 
-using CourseTestingApp.ObjectOrientedProgramming;
+int sum = calculator.Calculate(numbers);
 
-var pizza = new Inheritance.Pizza();
+Console.WriteLine("Sum is: " + sum);
 
-pizza.AddIngredient(new Inheritance.Cheddar());
-pizza.AddIngredient(new Inheritance.Mozzarella());
-pizza.AddIngredient(new Inheritance.TomatoSauce());
+// using CourseTestingApp.ObjectOrientedProgramming;
+//
+// var pizza = new Inheritance.Pizza();
+//
+// pizza.AddIngredient(new Inheritance.Cheddar());
+// pizza.AddIngredient(new Inheritance.Mozzarella());
+// pizza.AddIngredient(new Inheritance.TomatoSauce());
+//
+// Console.WriteLine(pizza.Describe());
+//
+// var ingredients = new List<Inheritance.Ingredient>
+// {
+//     new Inheritance.Cheddar(),
+//     new Inheritance.Mozzarella(),
+//     new Inheritance.TomatoSauce()
+// };
+//
+// foreach (var ingredient in ingredients)
+// {
+//     Console.WriteLine(ingredient.Name);
+// }
 
-Console.WriteLine(pizza.Describe());
 Console.ReadKey();
 
 //TryParse METHOD
@@ -282,5 +303,33 @@ public static class StringsTransformer
     {
         var result = input.Split(originalSeparator);
         return string.Join(targetSeparator, result);
+    }
+}
+
+public class NumbersSumCalculator
+{
+    public int Calculate(List<int> numbers)
+    {
+        int sum = 0;
+        foreach (var number in numbers)
+        {
+            if (ShallBeAdded(number))
+            {
+                sum += number;
+            }
+        }
+        return sum;
+    }
+
+    protected virtual bool ShallBeAdded(int number)
+    {
+        return true;
+    }
+}
+public class PositiveNumbersSumCalculator : NumbersSumCalculator
+{
+    protected override bool ShallBeAdded(int number)
+    {
+        return number > 0;
     }
 }
